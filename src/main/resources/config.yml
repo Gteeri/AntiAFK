@@ -1,0 +1,11 @@
+afk-after-seconds: 300
+warn-before-kick-seconds: 60
+kick-after-seconds: 600
+broadcast-afk: true
+broadcast-return: true
+prevent-rewards-while-afk: true
+detect-mouse-look: true
+language: en
+
+kick-message: "&cYou have been kicked for being AFK"
+afk-tag: "&7[AFK]"

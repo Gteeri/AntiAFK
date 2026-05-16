@@ -1,0 +1,24 @@
+name: AntiAFK
+version: ${project.version}
+main: dev.gteeri.antiafk.AntiAFK
+author: Gteeri
+api-version: '1.21'
+description: Anti-AFK system with movement detection and autokick
+
+commands:
+  afk:
+    description: Toggle AFK status or check status
+    usage: /afk [player]
+    aliases: [away]
+  antiafk:
+    description: Admin commands
+    usage: /antiafk <reload|list>
+    permission: antiafk.admin
+
+permissions:
+  antiafk.admin:
+    description: Admin access
+    default: op
+  antiafk.bypass:
+    description: Bypass AFK detection
+    default: false
